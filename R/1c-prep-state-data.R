@@ -8,7 +8,7 @@ source(here::here("R/0-config.R"))
 ################################################################################
 # Load relevant raw data sets (see 0-config) --------------
 liddie_state_data <- fread(here("data/raw/Jahred_PFAS_SSD_112026(in).csv"))
-epa_state_data <- fread(here("data/raw/EPA_state_PFAS_data_112026.xlsx"))
+epa_state_data <- read_excel(here("data/raw/EPA_state_PFAS_data_112026.xlsx"))
 
 ucmr3_select <- fread(here("data/intermediate/ucmr3_select"))
 ucmr5_select <- fread(here("data/intermediate/ucmr5_select"))

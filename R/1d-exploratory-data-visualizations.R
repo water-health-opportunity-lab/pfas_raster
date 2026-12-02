@@ -10,8 +10,6 @@ source(here::here("R/0-config.R"))
 ucmr3_averaged_values <- fread(here("data/intermediate/ucmr3_averaged_values"))
 ucmr5_averaged_values <- fread(here("data/intermediate/ucmr5_averaged_values"))
 
-
-
 # Plot distribution of PFAS [ ] in UCMR --------------------------------------
 ## UCMR 3
 pdf(file = here("figures/Exploratory_data_figures/ucmr3_PFAS_distribution.pdf"))

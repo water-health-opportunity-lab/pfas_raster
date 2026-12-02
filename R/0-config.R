@@ -33,19 +33,6 @@ pfas_liddie <- c("PFBS", "PFHxS", "PFOS", "PFOA", "PFNA")
 
 
 ################################################################################
-# Import Jahred's state data and EPA state data
-################################################################################
-# Jahred's data uploaded from shared folder upon request
-liddie_state_data <- read_csv(here("data/raw/Jahred_PFAS_SSD_112026(in).csv"))
-
-# EPA state data uploaded from EPA site "PFAS  Analytic Tools (https://awsedap.epa.gov/public/extensions/PFAS_Tools/PFAS_Tools.html)
-## 1. Select "Drinking Water - State" tab
-## 2. Under left column "Scope of Drinking Water Samples for Public Water Systems (PWSs):", select "All samples at PWS"
-## 3. Scroll to bottom data table and download full data table (download button located in top right corner of data table)
-
-epa_state_data <- read_excel(here("data/raw/EPA_state_PFAS_data_112026.xlsx"))
-
-################################################################################
 # Import EPA PWIS Map
 ################################################################################
 ## Version 3.0 downloaded from github (https://github.com/USEPA/ORD_SAB_Model/tree/main/Output_Data) (last updated: 03/17/2026; accessed: 10/09/2026)
@@ -53,7 +40,7 @@ pws <- read_sf(here("data", "raw", "EPA_CWS_V1")) %>%
   select(PWSID, geometry)
 saveRDS(pws, here("data", "intermediate", "epa_pws.rds"))
 
-################################################################################
+###############################################################################
 # Import PWIS ZIP codes served, add geometries
 ################################################################################
 # Shape files of ZCTAs to merge

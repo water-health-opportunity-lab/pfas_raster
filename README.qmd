@@ -60,6 +60,49 @@ This will show you the status of the packages in your project.
 
 **Work in the project:** You're now ready to work in the project! Any packages you install will be managed by renv.
 
+## 🔧 Requirements
+
+This project uses R. To begin, open `[repository-name].Rproj` in RStudio and run the scripts in the `script/` folder in order.
+
+## 🔐 API keys [EDIT]
+
+Store your API keys (e.g., [API name]) in an `.Renviron` file in your home directory:
+
+``` text
+[API_KEY_NAME]=your_key_here
+```
+
+Do not commit your `.Renviron` file to Git.
+
+# 🚧 Branching guidelines [EDIT]
+
+This project uses the Git Flow workflow. Please follow these conventions when contributing:
+
+**Start from the develop branch:**
+
+``` text
+git checkout develop
+git pull origin develop
+```
+
+**Create a new feature branch using the `feat/` prefix:**
+
+``` text
+git checkout -b feat/short-description
+```
+
+**Push your feature branch to GitHub:**
+
+``` text
+git push -u origin feat/short-description
+```
+
+**Submit a pull request** from your feature branch into `develop`. Tag [reviewer GitHub username] for review.
+
+# 📌 Project status [EDIT]
+
+This project is in active development under [funding source / grant].
+
 # Authors [EDIT]
 - Jordan E. Fischbach
 - Xindy Hu
